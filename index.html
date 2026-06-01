@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarav Wines | Premium Beer & Wine Shop Vashi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .font-vintage { font-family: 'Cinzel Decorative', serif; }
+        .font-sans-clean { font-family: 'Montserrat', sans-serif; }
+        .bg-vintage-dark { background-color: #120A0A; }
+        .text-gold { color: #D4AF37; }
+        .border-gold { border-color: #D4AF37; }
+        .bg-gold { background-color: #D4AF37; }
+
+        /* ELITE KINETIC GOLDEN WINE GLASS PRELOADER SYSTEM */
+        #preloader {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-color: #0c0606;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), transform 0.8s ease;
+        }
+        .preloader-hidden {
+            opacity: 0;
+            pointer-events: none;
+            transform: scale(1.04);
+        }
+        .loader-wrapper {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 28px;
+        }
+        /* Hypnotic Glowing Halo Ring */
+        .loading-ring {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 2px solid rgba(212, 175, 55, 0.05);
+            border-top: 2px solid #D4AF37;
+            border-right: 2px solid rgba(212, 175, 55, 0.4);
+            border-radius: 50%;
+            animation: spinRing 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite, pulseGlow 3s ease-in-out infinite;
+        }
+        .glass-container {
+            position: relative;
+            width: 60px;
+            height: 90px;
+            transform: translateY(-4px);
+        }
+        /* Golden Glass Bowl Outline */
+        .wine-glass {
+            position: absolute;
+            top: 0; left: 0;
+            width: 60px; height: 60px;
+            border: 2.5px solid #D4AF37;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            border-top: transparent;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.15);
+        }
+        /* Stem and Base Structure */
+        .glass-stem {
+            position: absolute;
+            bottom: 5px; left: 29px;
+            width: 2.5px; height: 30px;
+            background-color: #D4AF37;
+        }
+        .glass-base {
+            position: absolute;
+            bottom: 2px; left: 12px;
+            width: 36px; height: 3px;
+            background-color: #D4AF37;
+            border-radius: 50%;
+        }
+        /* Kinetic Liquid Swivel & Filling Animation */
+        .wine-liquid {
+            position: absolute;
+            bottom: 0; left: -20%; width: 140%; height: 0%;
+            background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #A3750F 100%);
+            border-radius: 35% 35% 0 0;
+            animation: pourWine 3s cubic-bezier(0.4, 0, 0.2, 1) infinite, waveMovement 1.5s ease-in-out infinite alternate;
+        }
+        @keyframes spinRing {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+            50% { transform: scale(1.03); box-shadow: 0 0 30px 2px rgba(212, 175, 55, 0.1); }
+        }
+        @keyframes pourWine {
+            0% { height: 0%; opacity: 0; }
+            12% { height: 0%; opacity: 1; }
+            65% { height: 75%; }
+            88% { height: 75%; opacity: 1; }
+            96% { height: 0%; opacity: 0; }
+            100% { height: 0%; opacity: 0; }
+        }
+        @keyframes waveMovement {
+            0% { transform: rotate(-3deg); }
+            100% { transform: rotate(3deg); }
+        }
+    </style>
+</head>
+<body class="bg-vintage-dark text-gray-200 font-sans-clean selection:bg-amber-950 selection:text-white overflow-x-hidden">
+
+    <!-- UPGRADED PRELOADER -->
+    <div id="preloader">
+        <div class="loader-wrapper">
+            <div class="loading-ring"></div>
+            <div class="glass-container">
+                <div class="wine-glass">
+                    <div class="wine-liquid"></div>
+                </div>
+                <div class="glass-stem"></div>
+                <div class="glass-base"></div>
+            </div>
+        </div>
+        <p class="font-vintage text-gold text-base tracking-[0.45em] uppercase animate-pulse">Aarav Wines</p>
+        <p class="text-[9px] text-stone-600 uppercase tracking-[0.3em] mt-2.5 font-semibold">Unlocking Premium Reserves...</p>
+    </div>
+
+    <div class="bg-stone-950 border-b border-stone-900/60 text-[10px] uppercase tracking-[0.25em] text-stone-400 py-3 text-center px-4 font-medium">
+        Connoisseur Curation & Premium Temp-Controlled Logistics Across Navi Mumbai
+    </div>
+
+    <!-- HEADER WITH MID-ALIGN MOBILE LOGO AND SOLID BACKGROUND -->
+    <header class="border-b border-stone-900 sticky top-0 bg-vintage-dark z-50 transition-all">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+            
+            <!-- Optimized Signature Logo Presentation - Centered on Mobile -->
+            <a href="#" class="flex items-center group mx-auto md:mx-0">
+                <div class="w-30 h-24 flex items-center justify-center overflow-hidden">
+                    <img src="/images/logo.png" alt="Aarav Wines Logo" class="max-w-full max-h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <!-- Expanded vector icon architecture for standalone precision -->
+                    <svg width="84" height="84" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="hidden text-gold transform group-hover:rotate-3 transition-all duration-500 hover:drop-shadow-[0_0_12px_rgba(212,175,55,0.4)]">
+                        <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3"/>
+                        <circle cx="50" cy="50" r="41" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+                        <path d="M32 26 H68 L54 55 V76 H63 V81 H37 V76 H46 V55 L32 26 Z" fill="currentColor" opacity="0.95"/>
+                        <line x1="36" y1="34" x2="64" y2="34" stroke="#120A0A" stroke-width="1.5"/>
+                    </svg>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-10 text-[11px] uppercase tracking-[0.25em] text-stone-300 font-medium">
+                <a href="#hero" class="hover:text-gold transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:width-0 after:height-[1px] after:bg-gold hover:after:w-full after:transition-all">Home</a>
+                <a href="#cellar" class="hover:text-gold transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:width-0 after:height-[1px] after:bg-gold hover:after:w-full after:transition-all">The Cellar</a>
+                <a href="#heritage" class="hover:text-gold transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:width-0 after:height-[1px] after:bg-gold hover:after:w-full after:transition-all">Our Heritage</a>
+                <a href="#contact" class="hover:text-gold transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:width-0 after:height-[1px] after:bg-gold hover:after:w-full after:transition-all">Location</a>
+            </nav>
+
+            <div class="hidden sm:block">
+                <a href="#contact" class="border border-gold text-gold px-6 py-2.5 text-xs uppercase tracking-widest hover:bg-gold hover:text-black transition-all duration-300 font-medium tracking-[0.15em]">
+                    Private Vault Access
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-[85vh] flex items-center justify-center px-6 border-b border-stone-950/60 overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center py-10 md:py-16">
+            
+            <div class="lg:col-span-7 space-y-6 md:space-y-8 text-center lg:text-left z-10">
+                <div class="inline-flex items-center gap-3 border border-stone-800 px-4 py-1.5 bg-stone-950/80">
+                    <span class="w-1.5 h-1.5 bg-gold rounded-none"></span>
+                    <span class="text-[10px] uppercase tracking-[0.25em] text-stone-400 font-semibold">ESTABLISHED COLLECTION • VINTAGE APEX</span>
+                </div>
+                <h1 class="font-vintage text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white leading-[1.12]">
+                    Where Time <br>
+                    <span class="text-gold">Meets Taste</span>
+                </h1>
+                <p class="text-stone-400 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base leading-relaxed font-light">
+                    Step inside Navi Mumbai’s elite destination for historic vintage reserves, masterfully preserved rare craft ales, and iconic spirits curated carefully for refined palates.
+                </p>
+                <div class="pt-2 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#cellar" class="bg-gold text-black font-semibold px-10 py-4 text-xs uppercase tracking-widest hover:bg-amber-500 transition-all text-center tracking-[0.2em]">
+                        Explore Vault
+                    </a>
+                    <a href="#contact" class="border border-stone-800 text-stone-300 px-10 py-4 text-xs uppercase tracking-widest hover:border-gold hover:text-gold transition-all text-center tracking-[0.2em]">
+                        Boutique Location
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 flex justify-center items-center relative">
+                <div class="absolute w-80 height-80 bg-stone-950 rounded-full blur-2xl -z-10 opacity-60"></div>
+                <div class="w-full max-w-md h-[320px] md:h-[460px] flex items-center justify-center border border-stone-900 bg-stone-950/30 p-4 overflow-hidden relative group">
+                    <img src="/images/hero-image.png" alt="Aarav Wines Premium Reserve Portfolio" class="max-h-full max-w-full object-contain transition-transform duration-1000 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    
+                    <div class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-8">
+                        <svg width="120" height="240" viewBox="0 0 100 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-stone-800 mb-4 opacity-50">
+                            <path d="M42 20 H58 V50 L68 70 V180 H32 V70 L42 50 Z" stroke="#D4AF37" stroke-width="1"/>
+                        </svg>
+                        <span class="text-[10px] text-stone-500 uppercase tracking-widest font-mono">Asset Render Space:<br>/images/hero-image.png</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- THE CELLAR SECTION -->
+    <section id="cellar" class="py-12 md:py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-12 md:mb-24 space-y-4">
+            <span class="text-xs uppercase tracking-[0.35em] text-gold font-semibold tracking-[0.3em]">The Elite Collection</span>
+            <h2 class="font-vintage text-3xl md:text-4xl text-white">Hand-Selected Curations</h2>
+            <div class="w-16 h-[1px] bg-gold mx-auto mt-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-stone-950 p-6 border border-stone-900 group hover:border-gold transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <div class="h-80 flex items-center justify-center mb-6 overflow-hidden bg-stone-900/10 border border-stone-900/40 relative">
+                        <img src="/images/i1.png" alt="Grand Reserve Elite Wine" class="max-h-full object-contain transition-transform duration-700 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                            <i class="fa-solid fa-wine-bottle text-stone-800 text-3xl mb-2"></i>
+                            <p class="text-[9px] text-stone-500 uppercase tracking-widest font-mono">/images/i1.png</p>
+                        </div>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Grand Reserve Vintage</span>
+                    <h3 class="font-vintage text-lg text-white mt-1 group-hover:text-gold transition-colors">Fine Estate Red Wine</h3>
+                    <p class="text-stone-400 text-xs mt-3 font-light leading-relaxed">Full-bodied architecture with exquisite oak lineage, dark autumn cherry notes, and unparalleled structure.</p>
+                </div>
+                <div class="mt-8 pt-4 border-t border-stone-900 flex justify-between items-center">
+                    <span class="text-stone-500 text-xs uppercase tracking-wider font-medium">Allocation Tier I</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gold font-medium">Inquire Vault →</span>
+                </div>
+            </div>
+
+            <div class="bg-stone-950 p-6 border border-stone-900 group hover:border-gold transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <div class="h-80 flex items-center justify-center mb-6 overflow-hidden bg-stone-900/10 border border-stone-900/40 relative">
+                        <img src="/images/i2.png" alt="Premium Imperial Brew Selection" class="max-h-full object-contain transition-transform duration-700 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                            <i class="fa-solid fa-beer-mug-empty text-stone-800 text-3xl mb-2"></i>
+                            <p class="text-[9px] text-stone-500 uppercase tracking-widest font-mono">/images/i2.png</p>
+                        </div>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Artisan Import Craft</span>
+                    <h3 class="font-vintage text-lg text-white mt-1 group-hover:text-gold transition-colors">Elite Imported Beer & Ales</h3>
+                    <p class="text-stone-400 text-xs mt-3 font-light leading-relaxed">Pristine low-temperature cellared batches featuring sophisticated structural crisp profiles.</p>
+                </div>
+                <div class="mt-8 pt-4 border-t border-stone-900 flex justify-between items-center">
+                    <span class="text-stone-500 text-xs uppercase tracking-wider font-medium">Chilled Reserve</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gold font-medium">Inquire Vault →</span>
+                </div>
+            </div>
+
+            <div class="bg-stone-950 p-6 border border-stone-900 group hover:border-gold transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <div class="h-80 flex items-center justify-center mb-6 overflow-hidden bg-stone-900/10 border border-stone-900/40 relative">
+                        <img src="/images/i3.png" alt="Prestige Champagne Sparkling" class="max-h-full object-contain transition-transform duration-700 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+                            <i class="fa-solid fa-champagne-glasses text-stone-800 text-3xl mb-2"></i>
+                            <p class="text-[9px] text-stone-500 uppercase tracking-widest font-mono">/images/i3.png</p>
+                        </div>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Prestige Cuvée</span>
+                    <h3 class="font-vintage text-lg text-white mt-1 group-hover:text-gold transition-colors">Luxe Champagnes & Sparkling</h3>
+                    <p class="text-stone-400 text-xs mt-3 font-light leading-relaxed">Bright floral aromatic definitions with a perfectly precise mineral zest finish designed to celebrate legacy.</p>
+                </div>
+                <div class="mt-8 pt-4 border-t border-stone-900 flex justify-between items-center">
+                    <span class="text-stone-500 text-xs uppercase tracking-wider font-medium">Limited Release</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gold font-medium">Inquire Vault →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HERITAGE SECTION -->
+    <section id="heritage" class="py-12 md:py-28 border-t border-stone-900 bg-stone-950/20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+            
+            <div class="flex justify-center relative">
+                <div class="w-full max-w-md h-[300px] md:h-[400px] border border-stone-900 bg-stone-950 flex items-center justify-center p-2 overflow-hidden relative group">
+                    <img src="/images/uncompromised.png" alt="Aarav Wines Uncompromised Craftsmanship" class="max-h-full max-w-full object-contain transition-transform duration-1000 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    
+                    <div class="hidden absolute inset-0 p-8">
+                        <div class="w-full h-full border border-stone-800 flex flex-col items-center justify-center text-center">
+                            <i class="fa-solid fa-award text-gold/30 text-4xl mb-3"></i>
+                            <p class="text-[10px] text-stone-500 uppercase tracking-widest font-mono">Asset Render Space:<br>/images/uncompromised.png</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <span class="text-xs uppercase tracking-[0.35em] text-gold font-semibold block">Uncompromising Standards</span>
+                <h2 class="font-vintage text-3xl md:text-4xl text-white leading-snug">Curating Legacies, Pouring Perfection</h2>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">
+                    Every element hosted within our premium collection undergoes rigorous structural authentication, origin background validation, and thermodynamic preservation monitoring. 
+                </p>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">
+                    We coordinate parameters directly with verified independent craft brewers and multi-generational global estate wineries to protect the complete sensory experience from barrel to pour.
+                </p>
+                <div class="grid grid-cols-2 gap-6 pt-2">
+                    <div class="border-l-2 border-gold pl-4">
+                        <span class="font-vintage text-2xl text-white block">100%</span>
+                        <span class="text-[10px] text-stone-500 uppercase tracking-widest font-medium">Verified Provenance</span>
+                    </div>
+                    <div class="border-l-2 border-gold pl-4">
+                        <span class="font-vintage text-2xl text-white block">2,500+</span>
+                        <span class="text-[10px] text-stone-500 uppercase tracking-widest font-medium">Signature Labels</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & ALLOCATION SECTION -->
+    <section id="contact" class="py-12 md:py-28 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 border-t border-stone-900/40">
+        
+        <div class="lg:col-span-5 space-y-8 bg-stone-950 p-6 md:p-12 border border-stone-900">
+            <div>
+                <h3 class="font-vintage text-2xl text-white">Boutique Sanctuary</h3>
+                <div class="w-12 h-[1px] bg-gold mt-3"></div>
+            </div>
+            
+            <div class="space-y-6 text-xs tracking-wide text-stone-300">
+                <div class="flex items-start gap-4">
+                    <div class="text-gold mt-1 text-sm"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="space-y-1">
+                        <p class="font-semibold text-white uppercase tracking-wider">Physical Location Address</p>
+                        <p class="text-stone-400 leading-relaxed font-light normal-case">
+                            Shop No 2, Plot no 7, Sector no 19C, <br>
+                            Vashi, Navi Mumbai - 400706
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="text-gold mt-1 text-sm"><i class="fa-solid fa-clock"></i></div>
+                    <div class="space-y-1">
+                        <p class="font-semibold text-white uppercase tracking-wider">Operational Hours</p>
+                        <p class="text-stone-400 font-light">Monday – Saturday: 11:00 AM – 11:00 PM</p>
+                        <p class="text-stone-400 font-light">Sunday Cellar Hours: 12:00 PM – 09:00 PM</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="text-gold mt-1 text-sm"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div class="space-y-1">
+                        <p class="font-semibold text-white uppercase tracking-wider">Corporate Concierge Desk</p>
+                        <p class="text-stone-400 font-light">concierge@aaravwines.com</p>
+                        <p class="text-stone-500 font-light mt-0.5">Inquire for priority local delivery routing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+            <h3 class="font-vintage text-2xl text-white">Secure Private Allocation Matrix</h3>
+            <form class="space-y-5 text-xs font-medium" onsubmit="event.preventDefault(); alert('Your sommelier selection inquiry has been securely routed to the Vashi concierge desk.');">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="space-y-1.5">
+                        <label class="text-stone-400 uppercase tracking-widest text-[10px] block">Full Name / Patron Identity</label>
+                        <input type="text" required class="w-full bg-stone-950 border border-stone-900 focus:border-gold outline-none p-3.5 text-white transition-all font-light">
+                    </div>
+                    <div class="space-y-1.5">
+                        <label class="text-stone-400 uppercase tracking-widest text-[10px] block">Secure Communication Email</label>
+                        <input type="email" required class="w-full bg-stone-950 border border-stone-900 focus:border-gold outline-none p-3.5 text-white transition-all font-light">
+                    </div>
+                </div>
+                <div class="space-y-1.5">
+                    <label class="text-stone-400 uppercase tracking-widest text-[10px] block">Curation Portfolio Preference</label>
+                    <select class="w-full bg-stone-950 border border-stone-900 focus:border-gold outline-none p-3.5 text-stone-400 font-light transition-all">
+                        <option>Curated Fine Vintage Wines Portfolio</option>
+                        <option>Premium Import Craft Beer Consignment</option>
+                        <option>Elite Champagne & Cuvée Private Stock</option>
+                        <option>High-End Corporate Luxury Gifting Systems</option>
+                    </select>
+                </div>
+                <div class="space-y-1.5">
+                    <label class="text-stone-400 uppercase tracking-widest text-[10px] block">Specific Curation Requirements</label>
+                    <textarea rows="4" class="w-full bg-stone-950 border border-stone-900 focus:border-gold outline-none p-3.5 text-white transition-all font-light resize-none" placeholder="State preferred flavor profiles, vintage years, or volumetric local event guidelines..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gold text-black font-semibold p-4 uppercase tracking-[0.2em] text-xs hover:bg-amber-500 transition-colors">
+                    Transmit Request to Sommelier
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-stone-950 bg-stone-950 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left space-y-1">
+                <p class="font-vintage text-xl text-gold tracking-widest font-bold">AARAV WINES</p>
+                <p class="text-[9px] text-stone-600 uppercase tracking-[0.2em]">© 2026 Aarav Beer & Wine shop. All rights reserved.</p>
+            </div>
+            <div class="flex gap-8 text-stone-500 text-lg">
+                <a href="#" class="hover:text-gold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-gold transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                const preloader = document.getElementById('preloader');
+                if (preloader) {
+                    preloader.classList.add('preloader-hidden');
+                }
+            }, 2600); 
+        });
+    </script>
+</body>
+</html>
